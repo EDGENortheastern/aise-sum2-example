@@ -1,0 +1,152 @@
+# Cohort Compass 🧭
+
+A [Flask](https://flask.palletsprojects.com/en/stable/), [Plotly](https://docs.plotly.com/) and [MongoDB](https://www.mongodb.com/docs/) web application that lets students register, log in, and submit the postcode where they usually live. The app groups those postcodes by Local Authority District (LAD) (England only 🏴󠁧󠁢󠁥󠁮󠁧󠁿) and shows an aggregated Plotly map of how many students come from each district. Individual postcodes are never shown publicly.
+
+## Business case
+
+The project team work for a higher education institution with students based across the country. Welcome Weeks bring cohorts together (Zoom-based), but students may still feel isolated if they do not know who lives nearby. The app aims to help students identify local peers while protecting individual privacy.
+
+The MVP should serve two purposes:
+
+- a teaching example of a full-stack project
+- a potential Welcome Week activity for students who are spread across different geographic areas
+
+### In scope
+
+- Student registration
+- Student login
+- Postcode submission
+- MongoDB storage
+- Local Authority District grouping
+- Plotly map showing aggregated student numbers per district
+- Hover interaction showing the student count for a district
+- Plain HTML and CSS interface
+
+### Out of scope
+
+- Institutional email validation (restricting sign-up to a specific institution)
+- Automatic emails introducing students from the same area
+- Sharing student contact details
+- Showing individual postcode points on the map
+- Complex frontend frameworks
+- Admin dashboards
+- Multiple levels of access
+
+Note that institutional email validation is intentionally **out of scope for the MVP**. Sign-up is open for now; validating that a user belongs to the institution is a future concern.
+
+## Future stretch features
+
+These are ideas for later and are not committed:
+
+- Validating sign-up against institutional email addresses
+- Emailing students at the end of Welcome Week with details of others in the same Local Authority District, so they can find each other and communicate (this same-area introduction feature is a stretch goal, not part of the MVP)
+- Multiple levels of access (for example, student and admin roles)
+
+## Tech stack
+
+- [Flask](https://flask.palletsprojects.com/en/stable/)
+- Python
+- MongoDB
+- Plotly
+- HTML and CSS
+
+## Data and privacy note
+
+Individual postcodes must never be displayed publicly. Postcodes are collected only to group students into Local Authority Districts, and the map shows **aggregated counts per district** — never individual points or addresses. Personal data is kept to the minimum needed for the MVP.
+
+## User Documentation
+
+🚧 TBA
+
+### Prerequisites
+
+Before running the app, make sure you have:
+
+- Python 3 installed
+- Git installed
+- MongoDB running locally, or access to a MongoDB Atlas connection string
+
+### 1. Clone the Repository
+
+```bash
+git clone git@github.com:EDGENortheastern/aise-sum2-example.git
+cd aise-sum2-example
+```
+
+### 2. Create a Virtual Environment
+
+Create a virtual environment in the project folder for Windows:
+
+```bash
+python -m venv venv
+```
+
+or macOS or Linux:
+
+```bash
+python3 -m venv venv
+```
+
+### 3. Activate the Virtual Environment
+
+On macOS or Linux:
+
+```bash
+source venv/bin/activate
+```
+
+On Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 4. Install the Dependencies
+
+Install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Configure MongoDB
+
+The app uses MongoDB to store user and postcode data.
+
+By default, the app expects MongoDB to run locally at:
+
+```text
+mongodb://localhost:27017
+```
+
+If you are using MongoDB Atlas, add your MongoDB connection string as an environment variable.
+
+On macOS or Linux:
+
+```bash
+export MONGO_URI="your-mongodb-connection-string"
+```
+
+On Windows PowerShell:
+
+```powershell
+$env:MONGO_URI="your-mongodb-connection-string"
+```
+
+### 6. Run the App
+
+Start the Flask development server:
+
+```bash
+flask run
+```
+
+### 7. Open the App
+
+Open the app in your browser:
+
+```text
+http://localhost:5000
+```
+
+The app should now be running locally.
