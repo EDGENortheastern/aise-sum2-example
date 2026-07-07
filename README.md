@@ -1,8 +1,10 @@
 # Cohort Compass 🧭
 
+## Product Proposal
+
 A [Flask](https://flask.palletsprojects.com/en/stable/), [Plotly](https://docs.plotly.com/) and [MongoDB](https://www.mongodb.com/docs/) web application that lets students register, log in, and submit the postcode where they usually live. The app groups those postcodes by Local Authority District (LAD) (England only 🏴󠁧󠁢󠁥󠁮󠁧󠁿) and shows an aggregated Plotly map of how many students come from each district. Individual postcodes are never shown publicly.
 
-## Business case
+### Business case
 
 The project team work for a higher education institution with students based across the country. Welcome Weeks bring cohorts together (Zoom-based), but students may still feel isolated if they do not know who lives nearby. The app aims to help students identify local peers while protecting individual privacy.
 
@@ -34,21 +36,13 @@ The MVP should serve two purposes:
 
 Note that institutional email validation is intentionally **out of scope for the MVP**. Sign-up is open for now; validating that a user belongs to the institution is a future concern.
 
-## Future stretch features
+### Future stretch features
 
 These are ideas for later and are not committed:
 
 - Validating sign-up against institutional email addresses
 - Emailing students at the end of Welcome Week with details of others in the same Local Authority District, so they can find each other and communicate (this same-area introduction feature is a stretch goal, not part of the MVP)
 - Multiple levels of access (for example, student and admin roles)
-
-## Tech stack
-
-- [Flask](https://flask.palletsprojects.com/en/stable/)
-- Python
-- MongoDB
-- Plotly
-- HTML and CSS
 
 ## Data and privacy note
 
@@ -57,6 +51,17 @@ Individual postcodes must never be displayed publicly. Postcodes are collected o
 ## User Documentation
 
 🚧 TBA
+
+## Technical Documentation
+
+## Tech stack
+
+- [Flask](https://flask.palletsprojects.com/en/stable/)
+- [Python](https://docs.python.org/3/)
+- [MongoDB](https://www.mongodb.com/docs/)
+- [Plotly](https://plotly.com/python/)
+- [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+- [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 ### Prerequisites
 
@@ -150,3 +155,17 @@ http://localhost:5000
 ```
 
 The app should now be running locally.
+
+## Design
+
+## Planning and Requirements
+
+## Full-Stack Development
+
+## Testing
+
+## Deployment and CI/CD
+
+## Evaluation
+
+## AI Usage Statement
