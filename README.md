@@ -162,6 +162,12 @@ The app should now be running locally.
 
 ## Full-Stack Development
 
+The project started by setting up the backend foundation. A Python virtual environment was created and Flask was installed as the first dependency, then frozen into `requirements.txt` so anyone cloning the repository can reproduce the same environment. Figure X shows Flask being installed and the dependencies being saved. A minimal Flask application (`app.py`) was then added with a homepage route and a `/health` route, giving a working server that runs locally with `flask run`. This forms the base that later work — the MongoDB connection, authentication, postcode submission and the Plotly map — builds on.
+
+![Installing Flask and freezing requirements.txt](docs/assets/install-flask-requirements.png)
+
+**Figure x: Installing Flask and freezing the project dependencies into `requirements.txt`.**
+
 ## Testing
 
 ## Deployment and CI/CD
