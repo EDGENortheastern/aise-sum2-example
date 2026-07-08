@@ -168,6 +168,12 @@ The project started by setting up the backend foundation. A Python virtual envir
 
 **Figure x: Installing Flask and freezing the project dependencies into `requirements.txt`.**
 
+Running `flask run` starts the development server, and visiting `http://127.0.0.1:5000/` returns the homepage route, which confirms the backend is working. Figure 2 shows the running server in the browser.
+
+![Cohort Compass homepage route running in the browser](docs/assets/homepage-route-running.png)
+
+**Figure 2: The Cohort Compass homepage route responding at `127.0.0.1:5000`.**
+
 ## Testing
 
 ## Deployment and CI/CD
