@@ -1,5 +1,6 @@
 import os
 
+import certifi
 from dotenv import load_dotenv
 from flask import Flask, jsonify
 from pymongo import MongoClient
@@ -14,7 +15,11 @@ MONGO_URI = os.environ.get("MONGO_URI", "mongodb://localhost:27017")
 app = Flask(__name__)
 
 # MongoClient connects lazily, so the app still boots if MongoDB is unreachable.
-client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=5000)
+client = MongoClient(
+    MONGO_URI,
+    serverSelectionTimeoutMS=5000,
+    tlsCAFile=certifi.where(),
+)
 db = client["cohort_compass"]
 
 
