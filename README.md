@@ -195,6 +195,18 @@ MongoDB Atlas was then prepared as the database layer for the application. Figur
 
 **Figure X5: The `cohort_compass` database and `users` collection created in MongoDB Atlas.**
 
+With the database in place, the Flask application (`app.py`) was connected to MongoDB using the PyMongo driver, reading the connection string from the `MONGO_URI` environment variable. To confirm the connection worked, a test user was inserted into the `users` collection from the terminal with the following command:
+
+```bash
+python -c "from app import db; print(db.users.insert_one({'name': 'test student', 'postcode': 'SW1A 1AA'}).inserted_id)"
+```
+
+Figure X7 shows the inserted document appearing in the `users` collection in MongoDB Atlas.
+
+![Test user document in the MongoDB Atlas users collection](docs/assets/test-user.png)
+
+**Figure X7: A test user inserted from the terminal, shown in the `cohort_compass` `users` collection.**
+
 The MongoDB connection string was not written directly into the Flask code. Instead, it was added to Render as an environment variable called `MONGO_URI`. Figure X6 shows the Render environment settings with the value hidden for security. 
 
 ![Render environment variable for MongoDB connection](docs/assets/render-mongo-uri-environment-variable.png)
