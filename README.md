@@ -169,7 +169,11 @@ The app should now be running locally.
 
 ## Design
 
-🚧 TBC
+The design process started with choosing Foundations primitives...
+
+![Foundations](docs/assets/foundations.png)
+
+**Figure X3: Choosing Render Web Service Option.**
 
 ## Planning and Requirements
 
