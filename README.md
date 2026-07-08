@@ -66,6 +66,14 @@ Individual postcodes must never be displayed publicly. Postcodes are collected o
 - [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [Render](https://render.com/docs)
 
+### Helper tech libraries
+
+Supporting libraries installed via `requirements.txt`:
+
+- [PyMongo](https://pymongo.readthedocs.io/en/stable/) — MongoDB driver for Python
+- [dnspython](https://www.dnspython.org/) — lets PyMongo resolve `mongodb+srv://` Atlas URLs
+- [python-dotenv](https://saurabh-kumar.com/python-dotenv/) — loads the connection string from a local `.env` file
+
 ### Prerequisites
 
 Before running the app, make sure you have:
