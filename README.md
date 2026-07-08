@@ -1,5 +1,7 @@
 # Cohort Compass 🧭
 
+🔗 **Live app:** [https://aise-sum2-example.onrender.com/](https://aise-sum2-example.onrender.com/)
+
 ## Product Proposal
 
 A [Flask](https://flask.palletsprojects.com/en/stable/), [Plotly](https://docs.plotly.com/) and [MongoDB](https://www.mongodb.com/docs/) web application that lets students register, log in, and submit the postcode where they usually live. The app groups those postcodes by Local Authority District (LAD) (England only 🏴󠁧󠁢󠁥󠁮󠁧󠁿) and shows an aggregated Plotly map of how many students come from each district. Individual postcodes are never shown publicly.
@@ -62,6 +64,7 @@ Individual postcodes must never be displayed publicly. Postcodes are collected o
 - [Plotly](https://plotly.com/python/)
 - [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
 - [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [Render](https://render.com/docs)
 
 ### Prerequisites
 
@@ -158,14 +161,67 @@ The app should now be running locally.
 
 ## Design
 
+🚧 TBC
+
 ## Planning and Requirements
 
+🚧 TBC
+
 ## Full-Stack Development
+
+The project started by setting up the backend foundation. A Python virtual environment was created and Flask was installed as the first dependency, then frozen into `requirements.txt` so anyone cloning the repository can reproduce the same environment. Figure X shows Flask being installed and the dependencies being saved. A minimal Flask application (`app.py`) was then added with a homepage route and a `/health` route, giving a working server that runs locally with `flask run`. This forms the base that later work — the MongoDB connection, authentication, postcode submission and the Plotly map — builds on.
+
+![Installing Flask and freezing requirements.txt](docs/assets/install-flask-requirements.png)
+
+**Figure X: Installing Flask and freezing the project dependencies into `requirements.txt`.**
+
+Running `flask run` starts the development server, and visiting `http://127.0.0.1:5000/` returns the homepage route, which confirms the backend is working. Figure X1 shows the running server in the browser.
+
+![Cohort Compass homepage route running in the local browser](docs/assets/homepage-route-running.png)
+
+**Figure X1: The Cohort Compass homepage route responding at `127.0.0.1:5000`.**
+
+MongoDB Atlas was then prepared as the database layer for the application. Figure X5 shows a database called `cohort_compass` was created, with a `users` collection to store user records submitted through the Flask application. The [Deployment to Render](#deployment-to-render) section describes how it was deployed.
+
+![MongoDB Atlas database and users collection](docs/assets/mongodb-users-collection.png)
+
+**Figure X5: The `cohort_compass` database and `users` collection created in MongoDB Atlas.**
+
+The MongoDB connection string was not written directly into the Flask code. Instead, it was added to Render as an environment variable called `MONGO_URI`. Figure X6 shows the Render environment settings with the value hidden for security. 
+
+![Render environment variable for MongoDB connection](docs/assets/render-mongo-uri-environment-variable.png)
+
+**Figure X6: The `MONGO_URI` environment variable stored securely in Render.**
 
 ## Testing
 
 ## Deployment and CI/CD
 
+### Deployment to Render
+
+After the Flask application worked locally, the project was deployed to Render as a Python Web Service as shown in Figure X3.
+
+![Render Web Service Option](docs/assets/render-web-service-option.png)
+
+**Figure X3: Choosing Render Web Service Option.**
+
+This moved the app from a local development server to a hosted online service with settings shown in Figure X4.
+
+![Render Web Service Settings](docs/assets/render-web-service-settings.png)
+
+Once deployed, the Render URL was tested in the browser. Visiting the homepage route confirmed that the deployed backend was responding online as shown in Figure X4.
+
+![Deployed Flask app running on Render](docs/assets/render-deployed-app.png)
+
+**Figure X4: The Flask application responding from its deployed Render URL.**
+
 ## Evaluation
 
-## AI Usage Statement
+Figma cannot make font size/weight into variables (it's a known limitation). Lato and type scale (Heading 22, Body 15, etc.) had to be Text Styles, not variables.
+
+## Appendix A
+
+### AI Usage Statement
+
+### Extra evidence
+
