@@ -168,4 +168,6 @@ The app should now be running locally.
 
 ## Evaluation
 
+Figma cannot make font size/weight into variables (it's a known limitation). Lato and type scale (Heading 22, Body 15, etc.) had to be Text Styles, not variables.
+
 ## AI Usage Statement
